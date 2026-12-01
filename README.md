@@ -77,3 +77,10 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vyshnavivempalli&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
+---
+
+<h2 align="center">👀 Profile Visitors</h2>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vyshnavivempalli&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+</p>
