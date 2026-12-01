@@ -70,3 +70,10 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=vyshnavivempalli&theme=tokyonight&hide_border=true" />
 </p>
+---
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vyshnavivempalli&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
