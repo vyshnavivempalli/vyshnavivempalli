@@ -1,1 +1,43 @@
-# vyshnavivyshnavi
+<h1 align="center">Hi 👋, I'm Vyshnavi Vempalli</h1>
+
+<h3 align="center">MCA Student | AI & Machine Learning Enthusiast</h3>
+
+<p align="center">
+  Passionate about technology, programming, and building intelligent applications.
+</p>
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 Pursuing Master of Computer Applications (MCA)
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 💻 Exploring Python and Web Development
+- 🚀 Building projects and improving my technical skills
+- 🌱 Always learning something new
+
+### 🛠️ Technical Skills
+
+- **Languages:** Python, Java, JavaScript
+- **Frontend:** HTML, CSS, React.js
+- **Backend:** Node.js
+- **AI/ML:** Machine Learning, NumPy, Pandas
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+- 🌐 3D Personal Portfolio
+- 🤖 AI Chatbot
+- 📊 Student Performance Prediction
+- 📚 Campus Library Management System
+
+### 🌐 Connect With Me
+
+- LinkedIn: ADD_YOUR_LINKEDIN_URL
+- GitHub: https://github.com/vyshnavivempalli
+
+---
+
+<p align="center">
+  <b>Learning • Building • Growing 🚀</b>
+</p>
