@@ -84,3 +84,10 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vyshnavivempalli&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 </p>
+---
+
+<h2 align="center">🐍 My Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vyshnavivempalli/vyshnavivempalli/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
