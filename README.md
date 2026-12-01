@@ -63,3 +63,10 @@
 
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vyshnavivempalli&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
+---
+
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vyshnavivempalli&theme=tokyonight&hide_border=true" />
+</p>
