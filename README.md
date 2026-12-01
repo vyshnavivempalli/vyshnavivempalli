@@ -41,3 +41,16 @@
 <p align="center">
   <b>Learning • Building • Growing 🚀</b>
 </p>
+---
+
+<h2 align="center">💻 Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,javascript,react,nodejs,git,github,vscode" />
+</p>
+
+<h3 align="center">🤖 AI & Data Science</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
+</p>
